@@ -1,0 +1,10 @@
+name   tom256
+p      0xffffffff0000000100000000000000017e72b42b30e7317793135661b1c4b117
+a      0xffffffff0000000100000000000000017e72b42b30e7317793135661b1c4b114
+b      0xb441071b12f4a0366fb552f8e21ed4ac36b06aceeb354224863e60f20219fc56
+l      0xffffffff00000001000000000000000000000000ffffffffffffffffffffffff
+gx     0x3
+gy     0x5a6dd32df58708e64e97345cbe66600decd9d538a351bb3c30b4954925b1f02d
+h      0x1
+shape  shortw
+rigid  somewhat rigid: fixed external curve (std.neuromancer.sk/other/Tom-256)

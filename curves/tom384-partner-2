@@ -1,0 +1,10 @@
+name   tom384-partner-2
+p      0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffeffffffff0000000000000000ffffffff
+a      0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffeffffffff0000000000000000fffffffc
+b      0x209983aa08af2dc3e9e75eda4af7a13df422e5d3a567b233990a13beb40892559ea41f7d64948fe9df04ec985cfff506
+l      0xfffffffffffffffffffffffffffffffffffffffffffffffeaf5f689f8669fb41b08d5f5edffd26599c434bbd978917c5
+gx     0x1
+gy     0x5362d9d3d174eb4535abcbf8fb6be65713d681322656c1c24b8c310b0215e24d6fa85c664035e8b7dbd4743ab49f9eea
+h      0x1
+shape  shortw
+rigid  somewhat rigid: frozen final choice (a=-3, smaller b of the two, least base point)

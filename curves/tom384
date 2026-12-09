@@ -1,0 +1,10 @@
+name   tom384
+p      0xfffffffffffffffffffffffffffffffffffffffffffffffeaf5f689f8669fb41b08d5f5edffd26599c434bbd978917c5
+a      0x821dfdc940e7f074ac481f8b2870c48962cce56abd72dfc42813a944cea15df78dc0a2d97fbf031ed26c9076826940ba
+b      0x9b5b584b655fdcb087d37f8c4fee893c0499223db5e004c674ea0dee48a4ec0c9e9f684099f2a51c62a2cce400cb1e4b
+l      0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffeffffffff0000000000000000ffffffff
+gx     0x2
+gy     0x6877d000515d0d307a0934e1d383fef5e38f5e0ca1c44b6bd00aa758298f5cd0e2b41028046866ee020bc04d2e59e8b
+h      0x1
+shape  shortw
+rigid  somewhat rigid: fixed external curve (std.neuromancer.sk/other/Tom-384)

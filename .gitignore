@@ -1,0 +1,12 @@
+# Local notes
+notes
+
+# Sage / Python artifacts
+*.sage.py
+__pycache__/
+*.pyc
+*.pdf
+
+
+# macOS metadata
+.DS_Store

@@ -1,0 +1,10 @@
+name   tom256-partner-7
+p      0xffffffff00000001000000000000000000000000ffffffffffffffffffffffff
+a      0xffffffff00000001000000000000000000000000fffffffffffffffffffffffc
+b      0x2cdd09a8723361a77749f36302fe09a79ec56761e2e3edd12d14768f57a8e397
+l      0xffffffff0000000100000000000000017e72b42b30e7317793135661b1c4b117
+gx     0x3
+gy     0x698e3fd821a7c568cacca91a44e6496f5c94348cca22df1cc838c72ee0bbc78a
+h      0x1
+shape  shortw
+rigid  somewhat rigid: frozen final choice (a=-3, smaller b of the two, least base point)

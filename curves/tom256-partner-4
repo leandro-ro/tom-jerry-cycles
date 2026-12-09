@@ -1,0 +1,10 @@
+name   tom256-partner-4
+p      0xffffffff00000001000000000000000000000000ffffffffffffffffffffffff
+a      0xffffffff00000001000000000000000000000000fffffffffffffffffffffffc
+b      0x50d2a7be3c7c586c79bbc5cb3ba21b6036c2aca09cc644b99610eca832d88ef1
+l      0xffffffff0000000100000000000000017e72b42b30e7317793135661b1c4b117
+gx     0x1
+gy     0x2505a2e6f2054a1a578cb451bd57d8189dbffa7ec80ea69a0b7e8565d7a5ba6e
+h      0x1
+shape  shortw
+rigid  somewhat rigid: other eligible a=-3 CM candidate; least positive x, smaller y

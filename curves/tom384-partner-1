@@ -1,0 +1,10 @@
+name   tom384-partner-1
+p      0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffeffffffff0000000000000000ffffffff
+a      0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffeffffffff0000000000000000fffffffc
+b      0xfa9415204eebc167931955bd7605ae297f22db3b58c0bae4bd3b3062f42210e89616a8d06e63cfa986e75baebac2eb26
+l      0xfffffffffffffffffffffffffffffffffffffffffffffffeaf5f689f8669fb41b08d5f5edffd26599c434bbd978917c5
+gx     0x2
+gy     0x8d51563ca9f4f34f4ab12d821685e5da13413ad574447930c564fe68dce152d0e902d273b3e3aeaee9433e198f52dd7
+h      0x1
+shape  shortw
+rigid  somewhat rigid: other eligible a=-3 CM candidate; least positive x, smaller y
